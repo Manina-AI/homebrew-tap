@@ -28,7 +28,6 @@ cat >"$dir/Formula/manina.rb.new" <<RUBY
 class Manina < Formula
   desc "Control a real iPhone or Android phone from the terminal or a coding agent"
   homepage "https://manina.ai"
-  version "$version"
   license "BUSL-1.1"
 
   livecheck do
@@ -38,22 +37,22 @@ class Manina < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Manina-AI/manina/releases/download/v#{version}/manina-darwin-arm64.tar.gz"
+      url "https://github.com/Manina-AI/manina/releases/download/v$version/manina-darwin-arm64.tar.gz"
       sha256 "$darwin_arm64"
     end
     on_intel do
-      url "https://github.com/Manina-AI/manina/releases/download/v#{version}/manina-darwin-x64.tar.gz"
+      url "https://github.com/Manina-AI/manina/releases/download/v$version/manina-darwin-x64.tar.gz"
       sha256 "$darwin_x64"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Manina-AI/manina/releases/download/v#{version}/manina-linux-arm64.tar.gz"
+      url "https://github.com/Manina-AI/manina/releases/download/v$version/manina-linux-arm64.tar.gz"
       sha256 "$linux_arm64"
     end
     on_intel do
-      url "https://github.com/Manina-AI/manina/releases/download/v#{version}/manina-linux-x64.tar.gz"
+      url "https://github.com/Manina-AI/manina/releases/download/v$version/manina-linux-x64.tar.gz"
       sha256 "$linux_x64"
     end
   end
