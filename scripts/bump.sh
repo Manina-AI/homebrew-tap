@@ -28,6 +28,8 @@ cat >"$dir/Formula/manina.rb.new" <<RUBY
 class Manina < Formula
   desc "Control a real iPhone or Android phone from the terminal or a coding agent"
   homepage "https://manina.ai"
+  # Said here, not left to brew: it would read "64" from the Linux URLs (linux-x64, linux-arm64).
+  version "$version"
   license "BUSL-1.1"
 
   livecheck do
