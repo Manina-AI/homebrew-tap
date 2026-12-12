@@ -10,6 +10,9 @@ brew install Manina-AI/tap/manina
 manina
 ```
 
+Naming the formula in full, as above, is enough for Homebrew to trust it. After a plain `brew tap Manina-AI/tap`,
+newer Homebrew versions ask for that first: `brew trust --formula manina-ai/tap/manina`, then `brew install manina`.
+
 `brew upgrade manina` brings it to the newest release. It runs on macOS (Apple Silicon and Intel) and Linux (x64 and
 arm64), from the same release archives as the [installer](https://github.com/Manina-AI/manina#install), with the
 helpers they carry in `native/`.

@@ -10,6 +10,9 @@ brew install Manina-AI/tap/manina
 manina
 ```
 
+像上面这样写全 formula 名，Homebrew 就会信任它。如果先单独执行了 `brew tap Manina-AI/tap`，较新的 Homebrew
+会要求先执行 `brew trust --formula manina-ai/tap/manina`，再 `brew install manina`。
+
 用 `brew upgrade manina` 更新到最新版本。支持 macOS（Apple Silicon 与 Intel）和 Linux（x64 与 arm64），
 使用的是与[安装脚本](https://github.com/Manina-AI/manina/blob/main/README.zh-CN.md#安装)相同的发布包，包括其中 `native/` 里的辅助程序。
 
