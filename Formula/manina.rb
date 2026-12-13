@@ -3,7 +3,7 @@ class Manina < Formula
   desc "Control a real iPhone or Android phone from the terminal or a coding agent"
   homepage "https://manina.ai"
   # Said here, not left to brew: it would read "64" from the Linux URLs (linux-x64, linux-arm64).
-  version "0.2.16"
+  version "0.2.17"
   license "BUSL-1.1"
 
   livecheck do
@@ -13,23 +13,23 @@ class Manina < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.16/manina-darwin-arm64.tar.gz"
-      sha256 "4601d60e24cb5a67350a240b9b29e2f7628205c0fa4cc8c0b15f773a7e10f892"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.17/manina-darwin-arm64.tar.gz"
+      sha256 "b4fb576fb33734060f88f29369988633561e518bda32b2a66ae2f00feddfdf75"
     end
     on_intel do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.16/manina-darwin-x64.tar.gz"
-      sha256 "d9238ce543fe66413ce859820e11aa1fef492bb2bf0167c3037d3301215c7b47"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.17/manina-darwin-x64.tar.gz"
+      sha256 "3ec4687ea95689876b23066d8d503b2b3eb75e523e2408f388d89cab717b0b26"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.16/manina-linux-arm64.tar.gz"
-      sha256 "4441f8e76d21f565a7bed7cb4d4fd0090abc44b1f3940af198393f8524071150"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.17/manina-linux-arm64.tar.gz"
+      sha256 "e58b084dc7f894332f72b48f892d191825ed17e60181888d7f187aa2836a5527"
     end
     on_intel do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.16/manina-linux-x64.tar.gz"
-      sha256 "032f725abca335cc2aac146165f4339c922f341e377c46f69ede0fb7984c7243"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.17/manina-linux-x64.tar.gz"
+      sha256 "765a291e829cd5c747fea92c8890b538e9137fcaf02cb6fdf6933eff44f2a866"
     end
   end
 
