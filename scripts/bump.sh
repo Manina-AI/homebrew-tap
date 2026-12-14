@@ -38,6 +38,8 @@ class Manina < Formula
   end
 
   on_macos do
+    # The oldest macOS Manina runs on (MACOS_MIN in Manina-AI/manina): brew says so before it downloads anything.
+    depends_on macos: :ventura
     on_arm do
       url "https://github.com/Manina-AI/manina/releases/download/v$version/manina-darwin-arm64.tar.gz"
       sha256 "$darwin_arm64"
