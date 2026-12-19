@@ -3,7 +3,7 @@ class Manina < Formula
   desc "Control a real iPhone or Android phone from the terminal or a coding agent"
   homepage "https://manina.ai"
   # Said here, not left to brew: it would read "64" from the Linux URLs (linux-x64, linux-arm64).
-  version "0.2.27"
+  version "0.2.28"
   license "BUSL-1.1"
 
   livecheck do
@@ -15,23 +15,23 @@ class Manina < Formula
     # The oldest macOS Manina runs on (MACOS_MIN in Manina-AI/manina): brew says so before it downloads anything.
     depends_on macos: :ventura
     on_arm do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.27/manina-darwin-arm64.tar.gz"
-      sha256 "f7a50ee3751be263b36bcc2f586ecab1fe9f3df4621dc79ccb2d0641cef10810"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.28/manina-darwin-arm64.tar.gz"
+      sha256 "e3d34cae08d69c10c99ef16a41f44b8faf82cff7221b492893f1f65c620d77c4"
     end
     on_intel do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.27/manina-darwin-x64.tar.gz"
-      sha256 "cc46001584a3784c125b43b49f27edac6636e2471ac58fc725c5d8024cce1874"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.28/manina-darwin-x64.tar.gz"
+      sha256 "659e14880ea93a6b29a8c971c7b1e4e310cea1441103c43f68dff2d7d77c9824"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.27/manina-linux-arm64.tar.gz"
-      sha256 "286745070f08f34273a4f5b87a011716b951a7e9777e8ef86d127ba81a00e227"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.28/manina-linux-arm64.tar.gz"
+      sha256 "2982148b9fe29977ee19e094d905bf8eac321ff7cc824cdf289813e91406abb7"
     end
     on_intel do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.27/manina-linux-x64.tar.gz"
-      sha256 "093976221e8735f3e97fdd35bdae6526136e45a0a976a8bbfc39e56a1e97516c"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.28/manina-linux-x64.tar.gz"
+      sha256 "4d4be4119d24e2fbc946c83ef744dbb7286dba8bb83dd946da4a0df79678dac0"
     end
   end
 
