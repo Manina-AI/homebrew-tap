@@ -3,7 +3,7 @@ class Manina < Formula
   desc "Control a real iPhone or Android phone from the terminal or a coding agent"
   homepage "https://manina.ai"
   # Said here, not left to brew: it would read "64" from the Linux URLs (linux-x64, linux-arm64).
-  version "0.2.38"
+  version "0.2.39"
   license "BUSL-1.1"
 
   livecheck do
@@ -15,23 +15,23 @@ class Manina < Formula
     # The oldest macOS Manina runs on (MACOS_MIN in Manina-AI/manina): brew says so before it downloads anything.
     depends_on macos: :ventura
     on_arm do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.38/manina-darwin-arm64.tar.gz"
-      sha256 "a7ca8e9335a4c3641e0f1f8a00a24cd2e908bc9728cfbe32c826989c009d5691"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.39/manina-darwin-arm64.tar.gz"
+      sha256 "26cc5b6284985e876f8f3698dd2cb24d7e63e122a3b367b667731d8db5669c9e"
     end
     on_intel do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.38/manina-darwin-x64.tar.gz"
-      sha256 "abbfeec81f4e343e4691d4da799b9542651901883dc9808959356a78bba8c4e4"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.39/manina-darwin-x64.tar.gz"
+      sha256 "e205a94e8c1813c105ecfaa933e9fd471b39acca0c3ae8be5e17b6c50ba19678"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.38/manina-linux-arm64.tar.gz"
-      sha256 "fffa7405a0c3723cce18138c138f911b5952801d61845316709ebe85ece1f1ea"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.39/manina-linux-arm64.tar.gz"
+      sha256 "c144c1347f27a7c2f0cc596ed610c1f2cb17fbdcced3eb7d7bb53e416df9e78a"
     end
     on_intel do
-      url "https://github.com/Manina-AI/manina/releases/download/v0.2.38/manina-linux-x64.tar.gz"
-      sha256 "6d3aff4acae93aeb4977454845ada78d4453324c312692c8f29e27adc7b9765c"
+      url "https://github.com/Manina-AI/manina/releases/download/v0.2.39/manina-linux-x64.tar.gz"
+      sha256 "48e8a4d8d0a4199c89ddf352f4823c4b1ba083b5af41962fd5cd1a0be687c8a7"
     end
   end
 
